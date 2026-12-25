@@ -1,0 +1,36 @@
+Pokopia eVRlution 0.1.0 Full  /  Quick controls for Recompia 0.16.0
+My setup uses a Meta Quest 3 with Virtual Desktop.
+Compatibility with other headsets is unconfirmed.
+
+TITLE          Right stick click opens VR Options
+IN GAME        Both stick clicks together. Highlight heading to change page.
+               Left stick navigates. A selects. B backs out.
+
+EVOLVED        Left stick moves. Left grip while moving runs. Right stick turns.
+               B jumps or starts Surf when offered. A interacts or plants.
+               Y collects. X stows. Point at a prompt and pull right trigger.
+               Hold left stick click for a screenshot. Hold right click to swap views.
+
+LEFT PALM      Tap left stick. Swipe with right finger. Grip to change hands.
+               Trigger or gesture to use the move. Click again to put it away.
+RIGHT PALM     Tap right stick. Swipe left or right for items, up or down for groups.
+               Left finger over a side card + left grip or trigger picks it.
+               Hold the star to pin. The center stack is equipped.
+POCKET         Right grip at right hip, lift, release. Swipe over food.
+BAG            Grip behind shoulder. Pull forward. Release to float.
+DEX            Grip at chest. Pull forward. Map up top. B closes from home.
+CAMERA         Grip camera in bag. Right stick zoom. X selfie. A or trigger shoots.
+BUILD          Have a Spit Out stack ready. Aim a green preview. Use RT or a trained spit sound.
+MIC            VR Options > Mic Training > Record Spit / Record Inhale > Test Sounds.
+
+TABLETOP       Virtual Desktop passthrough key RGB 255, 0, 255. Use VDXR.
+               Grip or pinch a blue handle. Two hands resize and turn.
+VISITORS       Hold grip or pinch until they lift. Two pinches change their size.
+               B returns one. Hold B to return all four. Room Play calls them over.
+FLOOR DITTO    Left stick moves. A jumps or talks. X starts or ends building.
+               Right stick aims. Y changes material. RT places. LT undoes.
+FURNITURE      Mark opposite top corners. Adjust, then A again to place.
+TV             Top left, top right, bottom. X curves. A confirms.
+               Toss Ditto toward the screen. Pull him out or click both sticks to return.
+
+See READ FIRST.txt for setup, detailed controls and troubleshooting.
